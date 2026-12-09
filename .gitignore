@@ -1,0 +1,36 @@
+# 证书与私钥（绝不能进仓库）
+*.p12
+*.pfx
+*.key
+*.pem
+*.cer
+*.crt
+*.der
+
+# 课程题库：属于教材/课程内容，公开托管有版权与学术风险
+*_bank.py
+*_bank.json
+题库*
+
+# 私有记录
+_private/
+个人记事*
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# 临时产物
+*.log
+*.tmp
+~$*
